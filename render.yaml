@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: menstruation-tracker
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DB_DSN
+        value: "mysql:host=your-db-host;dbname=your-db-name;charset=utf8mb4"
+      - key: DB_USER
+        value: "your-db-user"
+      - key: DB_PASS
+        value: "your-db-pass"
+      - key: WEBHOOK_SECRET
+        value: "replace-with-strong-secret"
